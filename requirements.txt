@@ -1,0 +1,6 @@
+numpy
+pin
+scipy
+toppra
+drake
+matplotlib
